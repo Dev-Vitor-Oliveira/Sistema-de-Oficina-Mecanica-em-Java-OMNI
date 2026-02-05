@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane fx:id="backgroundTable"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TableViewClienteController" stylesheets="@/resources/static/estiloTabela.css">
+
+    <children>
+        <TableView fx:id="tableView" AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+            <columns>
+                <TableColumn fx:id="clnId" text="ID" />
+                <TableColumn fx:id="clnNome" text="NOME DO CLIENTE" />
+                <TableColumn fx:id="clnDocumento" text="DOCUMENTO" />
+                <TableColumn fx:id="clnTelefone" text="TELEFONE" />
+                <TableColumn fx:id="clnTelefone2" text="TELEFONE 2" />
+                <TableColumn fx:id="clnEndereco" text="ENDEREÇO" />
+            </columns>
+        </TableView>
+    </children>
+</AnchorPane>

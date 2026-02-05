@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="conteinerPainel"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastrarVeiculoController" stylesheets="@/resources/static/estiloVeiculo.css">
+
+    <children>
+        <VBox fx:id="conteudoCentral" id="conteudoCentral" spacing="12.0" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.bottomAnchor="10">
+
+            <children>
+                <VBox fx:id="conteinerCard" id="conteinerCard" spacing="8.0">
+                    <children>
+                        <Label fx:id="lblCliente" id="titulo" text="FORMULÁRIO DO VEÍCULO" />
+
+                        <Label fx:id="lblPlaca" id="lblCampo" text="PLACA" />
+                        <TextField fx:id="txtPlaca" promptText="AAA-0000" maxWidth="Infinity" />
+
+                        <Label fx:id="lblFabricante" id="lblCampo" text="FABRICANTE" />
+                        <ComboBox fx:id="cbFabricante" promptText="Selecione o Fabricante" maxWidth="Infinity" />
+
+                        <Label fx:id="lblModelo" id="lblCampo" text="MODELO" />
+                        <ComboBox fx:id="cbModelo" promptText="Selecione o Modelo" maxWidth="Infinity" />
+
+                        <Label fx:id="lblAno" id="lblCampo" text="ANO DE FABRICAÇÃO" />
+                        <ComboBox fx:id="cbAno" promptText="Selecione o ano" maxWidth="Infinity" />
+
+                        <Label fx:id="lblCor" id="lblCampo" text="COR" />
+                        <TextField fx:id="txtCor" promptText="Cor do veículo" maxWidth="Infinity" />
+
+                        <Label fx:id="lblCombustivel" id="lblCampo" text="TIPO DE COMBUSTÍVEL" />
+                        <ComboBox fx:id="cbCombustivel" promptText="Selecione o combustível" maxWidth="Infinity" />
+
+                        <Label fx:id="lblQuilometragem" id="lblCampo" text="QUILOMETRAGEM" />
+                        <TextField fx:id="txtQuilometragem" promptText="Km rodados" maxWidth="Infinity" />
+
+                        <HBox alignment="CENTER" spacing="10">
+                            <children>
+                                <Button fx:id="btnVoltarParaCliente" id="btnVoltarParaCliente" mnemonicParsing="false" onAction="#voltarParaCliente" text="VOLTAR" />
+                                <Button fx:id="btnAvancarParaServico" id="btnAvancarParaServico" mnemonicParsing="false" onAction="#avancarParaServico" text="AVANÇAR" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+            <padding>
+                <Insets top="20" left="10" right="10" bottom="20"/>
+            </padding>
+        </VBox>
+    </children>
+</AnchorPane>

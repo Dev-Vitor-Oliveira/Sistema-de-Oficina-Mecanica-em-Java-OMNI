@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="conteinerPainel"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastrarOrdemServicoController" stylesheets="@/resources/static/estiloServico.css">
+
+    <children>
+        <VBox fx:id="conteudoCentral" id="conteudoCentral" spacing="12.0" AnchorPane.topAnchor="10" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.bottomAnchor="10">
+
+            <children>
+                <VBox fx:id="conteinerCard" id="conteinerCard" spacing="8.0">
+                    <children>
+                        <Label fx:id="lblTitulo" id="titulo" text="FORMULÁRIO DE SERVIÇO" />
+
+                        <Label id="lblCampo" text="DATA DE ABERTURA" />
+                        <DatePicker fx:id="dpDataAbertura" promptText="DD/MM/AAAA" maxWidth="Infinity" />
+
+                        <Label id="lblCampo" text="DATA DE CONCLUSÃO PREVISTA" />
+                        <DatePicker fx:id="dpDataConclusao" promptText="DD/MM/AAAA" maxWidth="Infinity" />
+
+                        <Label id="lblCampo" text="TIPO DE SERVIÇO" />
+                        <TextField fx:id="txtTipoServico" promptText="Tipo de serviço" maxWidth="Infinity" />
+
+                        <Label id="lblCampo" text="PEÇAS UTILIZADAS" />
+                        <TextField fx:id="txtPecas" promptText="Ex: filtro, pastilhas..." maxWidth="Infinity" />
+
+                        <Label id="lblCampo" text="OBSERVAÇÕES" />
+                        <TextField fx:id="txtObservacoes" promptText="Informações adicionais" maxWidth="Infinity" />
+
+                        <Label id="lblCampo" text="VALOR TOTAL" />
+                        <TextField fx:id="txtValorTotal" promptText="R$ 0,00" maxWidth="Infinity" />
+
+                        <HBox alignment="CENTER" spacing="10">
+                            <children>
+                                <Button fx:id="btnVoltarParaVeiculo" id="btnVoltarParaVeiculo" mnemonicParsing="false" text="VOLTAR" onAction="#voltarParaVeiculo" />
+                                <Button fx:id="btnCadastroServico" id="btnCadastroServico" mnemonicParsing="false" text="CADASTRAR" onAction="#cadastrarServico" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+            <padding>
+                <Insets top="20" left="10" right="10" bottom="20"/>
+            </padding>
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.geometry.Insets?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:id="backgroundPane" fx:controller="controller.MenuController" prefWidth="1000.0" prefHeight="700.0" stylesheets="@/resources/static/menu.css">
+
+    <!-- BARRA SUPERIOR -->
+    <top>
+        <AnchorPane fx:id="topBand" prefHeight="15.0" prefWidth="600.0" BorderPane.alignment="CENTER"/>
+    </top>
+
+    <!-- MENU LATERAL ESQUERDO -->
+    <left>
+        <AnchorPane fx:id="hboxLeft" prefHeight="700.0" prefWidth="180.0" BorderPane.alignment="CENTER">
+            <children>
+
+                <!-- HBox DO TÍTULO DO MENU -->
+                <HBox layoutY="10.0" layoutX="10.0" alignment="CENTER_LEFT" spacing="10">
+                    <children>
+                        <ImageView fitHeight="24" fitWidth="24">
+                            <image>
+                                <Image url="@../resources/imagens/iconeMenu.png"/>
+                            </image>
+                        </ImageView>
+                        <Label fx:id="menu" text="MENU"/>
+                    </children>
+                </HBox>
+
+                <!-- VBox COM OS BOTÕES -->
+                <VBox fx:id="vboxMenu" AnchorPane.topAnchor="50.0" AnchorPane.bottomAnchor="0.0" prefWidth="180.0" spacing="15" fillWidth="true">
+                    <children>
+
+                        <JFXButton fx:id="btnCadastroServico" maxWidth="Infinity" onAction="#mudarTelaCadastro" text="CADASTRAR SERVIÇO">
+                            <graphic>
+                                <ImageView fitHeight="24" fitWidth="24">
+                                    <image>
+                                        <Image url="@../resources/imagens/iconeAdicionar.png"/>
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </JFXButton>
+
+                        <JFXButton fx:id="btnTabelaServiço" maxWidth="Infinity" onAction="#mostrarTabelaServicos" text="TABELA DE SERVIÇOS">
+                            <graphic>
+                                <ImageView fitHeight="24" fitWidth="24">
+                                    <image>
+                                        <Image url="@../resources/imagens/iconeTabela.png"/>
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </JFXButton>
+
+                        <JFXButton fx:id="btnTabelaCliente" maxWidth="Infinity" onAction="#mostrarTabelaClientes" text="TABELA DE CLIENTES">
+                            <graphic>
+                                <ImageView fitHeight="24" fitWidth="24">
+                                    <image>
+                                        <Image url="@../resources/imagens/iconeTabela.png"/>
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </JFXButton>
+
+                        <JFXButton fx:id="btnTabelaVeiculo" maxWidth="Infinity" onAction="#mostrarTabelaVeiculo" text="TABELA DE VEICULOS">
+                            <graphic>
+                                <ImageView fitHeight="24" fitWidth="24">
+                                    <image>
+                                        <Image url="@../resources/imagens/iconeTabela.png"/>
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </JFXButton>
+
+                        <VBox VBox.vgrow="ALWAYS"/>
+
+                        <JFXButton fx:id="btnSair" maxWidth="Infinity" onAction="#sairDoSistema" text="SAIR">
+                            <graphic>
+                                <ImageView fitHeight="24" fitWidth="24">
+                                    <image>
+                                        <Image url="@../resources/imagens/iconeSair.png"/>
+                                    </image>
+                                </ImageView>
+                            </graphic>
+                        </JFXButton>
+
+                    </children>
+                </VBox>
+
+                <!-- LINHA VERTICAL -->
+                <AnchorPane fx:id="linhaVertical" AnchorPane.topAnchor="50.0" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0" prefWidth="4.0" id="linhaVertical" />
+
+
+            </children>
+        </AnchorPane>
+    </left>
+</BorderPane>
+

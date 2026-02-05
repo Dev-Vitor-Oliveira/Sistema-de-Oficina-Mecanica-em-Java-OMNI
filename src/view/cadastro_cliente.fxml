@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="conteinerPainel"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.CadastrarClienteController" stylesheets="@/resources/static/estiloCliente.css">
+
+    <children>
+        <VBox fx:id="conteudoCentral" id="conteudoCentral" spacing="20.0" maxWidth="400.0" AnchorPane.topAnchor="20" AnchorPane.leftAnchor="0" AnchorPane.rightAnchor="0">
+            <children>
+                <VBox id="conteinerCard" fx:id="conteinerCard" spacing="15.0">
+                    <children>
+                        <Label fx:id="lblCliente" id="titulo" text="FORMULÁRIO DO CLIENTE" />
+                        <Label fx:id="lblNome" id="lblNome" text="NOME" />
+                        <TextField fx:id="txtNome" promptText="Nome do Cliente" />
+                        <Label fx:id="lblDocumento" id="lblDocumento" text="CPF/CNPJ" />
+                        <TextField fx:id="txtDocumento" promptText="000.000.000-00 / (00.000.000/0000-00)" />
+                        <Label fx:id="lblTelefone" id="lblTelefone" text="TELEFONE" />
+                        <TextField fx:id="txtTelefone" promptText="(XX) XXXXX-XXXX" />
+                        <Label fx:id="lblTelefone2" id="lblTelefone2" text="TELEFONE 2" />
+                        <TextField fx:id="txtTelefone2" promptText="(XX) XXXXX-XXXX" />
+                        <Label fx:id="lblEndereco" id="lblEndereco" text="ENDEREÇO" />
+                        <TextField fx:id="txtEndereco" promptText="Rua, Número, Bairro, Cidade" />
+
+                        <HBox alignment="CENTER" spacing="10">
+                            <children>
+                                <Button fx:id="btnAvancarParaVeiculo" id="btnAvancarParaVeiculo" mnemonicParsing="false" onAction="#avancarParaVeiculo" text="AVANÇAR" />
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+            <padding>
+                <Insets top="40" left="20" right="20" bottom="20" />
+            </padding>
+        </VBox>
+    </children>
+</AnchorPane>

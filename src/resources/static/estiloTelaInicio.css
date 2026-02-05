@@ -1,0 +1,78 @@
+/* Fonte padrão e reset */
+* {
+    -fx-font-family: "Segoe UI";
+}
+
+/* Fundo do AnchorPane (caso necessário fallback) */
+.anchor-pane {
+    -fx-background-color: transparent;
+}
+
+/* Caixa central (v-box) sobre o vídeo */
+.v-box {
+    -fx-background-color: rgba(18, 18, 18, 0.75);
+    -fx-background-radius: 12px;
+    -fx-alignment: center;
+    -fx-padding: 40 20 20 20;
+    -fx-spacing: 20;
+}
+
+/* Título centralizado e vermelho forte */
+#titulo {
+    -fx-text-fill: #e10600;
+    /* vermelho vibrante */
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-wrap-text: true;
+    -fx-alignment: center;
+}
+
+/* Labels dos campos */
+#lblUsuario,
+#lblSenha {
+    -fx-text-fill: #e10600;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-alignment: baseline-left;
+    -fx-padding: 0 0 2px 0;
+}
+
+/* Campos de texto (usuário e senha) */
+.text-field,
+.password-field {
+    -fx-background-color: #101010;
+    -fx-text-fill: #ffffff;
+    -fx-border-color: #333333;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px;
+    -fx-font-size: 14px;
+}
+
+/* Foco vermelho nos campos */
+.text-field:focused,
+.password-field:focused {
+    -fx-border-color: #e10600;
+    -fx-effect: dropshadow(gaussian, #e10600, 8, 0.3, 0, 0);
+}
+
+/* Botões principais */
+.button {
+    -fx-background-color: #e10600;
+    /* vermelho Netflix */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+    -fx-padding: 10px;
+    -fx-border-width: 0px;
+    -fx-min-width: 150px;
+}
+
+/* Efeito hover no botão */
+.button:hover {
+    -fx-background-color: #e10600;
+    /* vermelho escuro no hover */
+}

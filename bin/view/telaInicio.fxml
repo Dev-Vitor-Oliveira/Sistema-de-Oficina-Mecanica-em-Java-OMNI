@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.media.*?>
+
+<StackPane fx:id="rootPane"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TelaIniciocontroller" styleClass="anchor-pane" stylesheets="@/resources/static/estiloTelaInicio.css" prefWidth="1000.0" prefHeight="700.0" maxWidth="Infinity" maxHeight="Infinity">
+
+    <children>
+
+        <!-- VÍDEO DE FUNDO -->
+        <MediaView fx:id="mediaView" preserveRatio="false" StackPane.alignment="CENTER" />
+
+        <!-- FORMULÁRIO EM CIMA DO VÍDEO -->
+        <VBox fx:id="vboxMain" alignment="TOP_CENTER" spacing="20" maxWidth="450" styleClass="v-box">
+            <StackPane.margin>
+                <Insets top="80"/>
+            </StackPane.margin>
+
+            <Label fx:id="lblTitulo" text="O.M.N.I" id="titulo"/>
+
+            <ImageView fx:id="userIcon" fitHeight="100.0" fitWidth="100.0" preserveRatio="true">
+                <image>
+                    <Image url="@../resources/imagens/iconeUser.png"/>
+                </image>
+            </ImageView>
+
+            <VBox spacing="4" alignment="BASELINE_LEFT">
+                <Label fx:id="lblUsuario" text="USUÁRIO" id="lblUsuario"/>
+                <TextField fx:id="txtUsuario" promptText="Digite seu usuário"/>
+            </VBox>
+
+            <VBox spacing="4" alignment="BASELINE_LEFT">
+                <Label fx:id="lblSenha" text="SENHA" id="lblSenha"/>
+                <PasswordField fx:id="txtSenha" promptText="Digite sua senha"/>
+            </VBox>
+
+            <HBox spacing="15.0" alignment="CENTER">
+                <Button fx:id="btnEntrar" text="ENTRAR" onAction="#entrar"/>
+                <Button fx:id="btnInscrever" text="SE INSCREVER" onAction="#inscrever"/>
+            </HBox>
+        </VBox>
+    </children>
+</StackPane>

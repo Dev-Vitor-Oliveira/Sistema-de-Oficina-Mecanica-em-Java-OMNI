@@ -1,0 +1,99 @@
+* {
+    -fx-font-family: "Segoe UI";
+    -fx-font-weight: bold;
+}
+/* Fundo escuro no backgroundPane */
+#backgroundPane {
+    -fx-background-color: #121212;
+    /* tom escuro neutro */
+}
+#menu{
+    -fx-font-size: 20px;
+    -fx-text-fill: white;
+    
+}
+
+/* #backgroundPane {
+    -fx-background-image: url("../imagens/backgroundPane2.png");
+    -fx-background-repeat: no-repeat;
+    -fx-background-position: center center;
+    -fx-background-size: cover;    /* Mostra a imagem inteira */
+/* } */
+
+/* Topo com vermelho vibrante */
+#topBand {
+    -fx-background-color: linear-gradient(to right, #ff0000, #8b0000);
+}
+
+/* Menu lateral com fundo escuro */
+#hboxLeft {
+    -fx-background-color: linear-gradient(to bottom, #111, #222);
+}
+
+/* Estilo base dos botões */
+.jfx-button {
+    -fx-background-color: #ff1a1a;
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-padding: 16px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-radius: 0;
+    -fx-background-radius: 0;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(three-pass-box, rgba(255, 0, 0, 0.4), 6, 0.5, 0, 3);
+    -fx-graphic-text-gap: 12px;
+    -fx-background-insets: 0;
+    -fx-position-shape: true;
+    -fx-border-width: 0 0 3px 0;
+    /* borda embaixo com 0 inicial */
+    -fx-border-color: transparent;
+    /* invisível por padrão */
+    -fx-transition: all 0.4s ease;
+}
+
+/* Efeito ao passar o mouse */
+.jfx-button:hover {
+    -fx-background-color: linear-gradient(to right, #ff4d4d 0%, #ff1a1a 50%, #ff4d4d 100%);
+    -fx-text-fill: white;
+    -fx-scale-x: 1.03;
+    -fx-scale-y: 1.03;
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.6), 8, 0.3, 0, 3);
+    -fx-border-color: #ffffff;
+    /* linha branca (ou escolha outra cor) */
+    -fx-border-width: 0 0 3px 0;
+    /* linha visível embaixo */
+}
+
+/* Responsividade */
+@media screen and (max-width: 600px) {
+    #backgroundPane {
+        -fx-pref-width: 100%;
+        -fx-pref-height: 100%;
+    }
+
+    #hboxLeft {
+        -fx-pref-width: 100px;
+    }
+
+    .jfx-button {
+        -fx-font-size: 12px;
+        -fx-padding: 10px;
+    }
+}
+
+/* #linhaVertical {
+    -fx-background-color: linear-gradient(to bottom, #ff0000, transparent);
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.6), 14, 0.3, 0, 0);
+    -fx-background-radius: 2px;
+    -fx-opacity: 0.85;
+    -fx-transition: all 0.7s ease;
+} */
+
+#linhaVertical {
+    -fx-background-color: linear-gradient(to bottom, #ff1a1a, #8b0000);
+    -fx-effect: dropshadow(gaussian, rgba(255, 0, 0, 0.5), 10, 0.3, 0, 0);
+    -fx-background-radius: 2px;
+    -fx-opacity: 0.9;
+    -fx-transition: all 0.4s ease;
+}

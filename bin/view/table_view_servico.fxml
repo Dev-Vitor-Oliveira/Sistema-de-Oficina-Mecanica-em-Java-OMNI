@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.control.ScrollPane?>
+
+<AnchorPane fx:id="backgroundTable"
+    xmlns="http://javafx.com/javafx/21.0.1"
+    xmlns:fx="http://javafx.com/fxml/1" fx:controller="controller.TableViewServicoController" stylesheets="@/resources/static/estiloTabela.css">
+
+    <children>
+<ScrollPane AnchorPane.topAnchor="0.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" fitToHeight="true" fitToWidth="false" hbarPolicy="AS_NEEDED" vbarPolicy="AS_NEEDED">
+
+            <content>
+                <TableView fx:id="tableView" prefWidth="1200">
+                    <columns>
+                        <TableColumn fx:id="clnId" text="ID" />
+                        <TableColumn fx:id="clnNome" text="NOME DO CLIENTE" />
+                        <TableColumn fx:id="clnPlaca" text="PLACA" />
+                        <TableColumn fx:id="clnModelo" text="MODELO" />
+                        <TableColumn fx:id="clnTipoCombustivel" text="COMBUSTÍVEL UTILIZADO" />
+                        <TableColumn fx:id="clnQuilometragem" text="QUILOMETRAGEM" />
+                        <TableColumn fx:id="clnTipoServico" text="TIPO DE SERVIÇO" />
+                        <TableColumn fx:id="clnDataAbertura" text="DATA DE ABERTURA" />
+                        <TableColumn fx:id="clnDataConclusao" text="DATA DE CONCLUSÃO" />
+                        <TableColumn fx:id="clnPecasUtilizadas" text="PEÇAS UTILIZADAS" />
+                        <TableColumn fx:id="clnObservacoes" text="OBSERVAÇÕES" />
+                        <TableColumn fx:id="clnValorTotal" text="VALOR TOTAL" />
+                    </columns>
+                </TableView>
+            </content>
+        </ScrollPane>
+    </children>
+</AnchorPane>
